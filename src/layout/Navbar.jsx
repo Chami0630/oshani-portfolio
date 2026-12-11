@@ -33,8 +33,8 @@ export default function Navbar() {
           onClick={closeMenu}
           className="text-xl md:text-2xl font-bold tracking-tight"
         >
-          <span className="gradient-text">CO.</span>
-          <span className="text-white">DEV</span>
+          <span className="gradient-text">CHAMIKA</span>
+          <span className="text-white">OSHANI</span>
         </a>
 
         {/* Desktop Navigation */}
